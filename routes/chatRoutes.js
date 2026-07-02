@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const ChatMessage = require("../models/ChatMessage");
+const ChatMessage = require("../models/ChatMessages");
 const verifyToken = require("../middleware/auth");
 
 // Secure Message Processing
